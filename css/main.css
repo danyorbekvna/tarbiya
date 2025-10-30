@@ -3,3 +3,15 @@
   margin: 0 auto;
   padding: 0 auto;
 }
+.header__title {
+  text-align: center;
+  color: #000080;
+}
+.box {
+  display: flex;
+  justify-content: center;
+}
+.header__subtitle {
+  text-align: center;
+  color: #228b22;
+}
